@@ -15,7 +15,7 @@ public class EmployeeServiceImpl implements EmployeeService {
     public EmployeeServiceImpl(EmployeeRepository employeeRepository) {
         this.employeeRepository = employeeRepository;
     }
-
+    // Employee business logic implementation
     @Override
     public Employee createEmployee(Employee employee) {
 
